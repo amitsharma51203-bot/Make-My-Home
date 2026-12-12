@@ -1,0 +1,6 @@
+{
+  "name": "ArchStudio 3D - Smart Home Designer",
+  "description": "Interactive 2D & 3D realistic home design studio with custom wall dimensions, doors, windows, custom stairs with automatic ceiling cutouts, smart lighting, and floorplan uploads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
